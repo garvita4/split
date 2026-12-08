@@ -7,23 +7,6 @@ This keyboard can be used as wired keybaord as well as the wireless keybaord wit
 
 ![Fully Assembled Keyboard](images/kbd-final.png)
 
-
-##  Collaboration & Attribution (Team Project)
-
-This project was built in collaboration with my friend **Mr. Chronos** ([Chronos-03/Chronos-keybaord](https://github.com/Chronos-03/Chronos-keybaord)).as I was learning several things from scratch, we worked together over meet sessions. our files look very similar beause they were made side by side in real time. I created my own project files step-by-step alongside him and mutually debugged issues.
-you'll see that my schematics and pcb are exactly same as Mr. Chronos, so i wanna clarify that my schematic was made by me only and it looks same bcz we did it side by side together on our own projects, and about the pcb, we both made our own first(as recorded in lapse) but i chose his pcb as the final one as it was better for manufacturing....but i hope we get the time recorded on the lapse for that.
-
-###  Breakdown of Contributions (What I Did vs. What Chronos Did)
-
-**What I Did Myself (Time Claimed):**
-Drew the complete schematic in KiCad myself while following along in real time, verifying component connections, and helping spot/fix schematic errors during our sessions.Placed the components, routed the PCB tracks on my board, and resolved the DRC/ERC errors with his help. Built the 3D case step-by-step while learning CAD modeling from him. I also independently modified and fine-tuned my case design by adding rounded corners (fillets) to give it a smoother, distinct aesthetic compared to his.
-
-**What Mr. Chronos Did (Time NOT Claimed):**
-Guided me through the schematic design, PCB routing rules, error resolution, and 3D CAD workflow via screen share.The PCB panelization / mouse bites and shared fabrication prep were done directly by Mr. Chronos. **I have not claimed any time for this part.**
-
-## Why did i make this
-I just wanted to make something cool which i myself yould love to use in a long run.And this idea came randomly, while discussing projects with my friend Mr. Chronos.We both liked the idea, so we decided to stick with it and gradually started adding more features to make it our own.
-
 ## Key Features
 
 ### Split Mechanical Layout
@@ -140,10 +123,6 @@ The keyboard case was designed in Fusion 360 to fit all the components, includin
 ## Firmware Status
 
 I wrote the firmware before the physical hardware was assembled, so I haven't been able to test it on the actual PCB yet. Once the boards are ready, I'll flash them and check each component individually. I'll make changes wherever needed and update the code based on how everything performs on the actual hardware.
-
-**AI Disclosure:** AI tools were used as an aid only during firmware development. I initially considered existing keyboard firmware frameworks like QMK and ZMK, but their hardware support and existing implementations didn't directly fit all the requirements of this project. QMK has limited built-in Bluetooth support, while ZMK's tested hardware support does not directly cover my ESP32-S3 setup, and its display support is still under development. Integrating all the additional features, including the TFT displays, rotary encoders, RFID/NFC modules, and individually controlled backlighting, would therefore require additional customization.
-
-I decided to develop custom firmware using C++ with ESP-IDF and FreeRTOS, taking AI assistance for writing parts of the code, implementing features, debugging, and refining the logic. **AI assistance was limited to the firmware side of the project.** The hardware design, schematic capture, PCB layout, and 3D CAD modeling were done separately by me, alongside guidance from Mr. Chronos.
 
 Once the physical hardware is assembled and the initial testing is complete, I'll work on optimizing the firmware, fixing any hardware-related issues, and updating the code and documentation as soon as possible.
 
